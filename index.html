@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Harbor Limited | 顶盈科技有限公司</title>
+    <meta name="description" content="Apex Harbor Limited - 香港科技型贸易企业，专注于战略矿产资源进出口业务">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1a4d7c"/>
+                                <stop offset="100%" style="stop-color:#2b6cb0"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Mountain/Apex shape -->
+                        <path d="M50 15 L20 75 L35 75 L50 50 L65 75 L80 75 Z" fill="url(#logoGradient)" opacity="0.9"/>
+                        <!-- Inner A shape -->
+                        <path d="M50 25 L38 70 L44 70 L50 55 L56 70 L62 70 Z" fill="#0a1628" opacity="0.3"/>
+                        <!-- Wave elements -->
+                        <path d="M15 80 Q30 75, 50 80 Q70 85, 85 80" stroke="#2b6cb0" stroke-width="2" fill="none"/>
+                        <path d="M20 86 Q35 82, 50 86 Q65 90, 80 86" stroke="#2b6cb0" stroke-width="1.5" fill="none" opacity="0.7"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-en">APEX HARBOR</span>
+                    <span class="logo-divider">|</span>
+                    <span class="logo-zh">顶盈科技</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">首页 / Home</a>
+                <a href="#about" class="nav-link">关于 / About</a>
+                <a href="#business" class="nav-link">业务 / Business</a>
+                <a href="#contact" class="nav-link">联系 / Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-gradient-overlay"></div>
+        <div class="hero-particles"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="heroLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#4299e1"/>
+                                <stop offset="50%" style="stop-color:#2b6cb0"/>
+                                <stop offset="100%" style="stop-color:#1a4d7c"/>
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <g filter="url(#glow)">
+                            <path d="M50 15 L20 75 L35 75 L50 50 L65 75 L80 75 Z" fill="url(#heroLogoGradient)"/>
+                            <path d="M50 25 L38 70 L44 70 L50 55 L56 70 L62 70 Z" fill="#ffffff" opacity="0.15"/>
+                        </g>
+                        <path d="M15 80 Q30 75, 50 80 Q70 85, 85 80" stroke="#4299e1" stroke-width="2" fill="none" opacity="0.8"/>
+                        <path d="M20 86 Q35 82, 50 86 Q65 90, 80 86" stroke="#2b6cb0" stroke-width="1.5" fill="none" opacity="0.5"/>
+                    </svg>
+                </div>
+
+                <div class="hero-text-group">
+                    <h1 class="hero-title-en">APEX HARBOR</h1>
+                    <div class="hero-title-zn">顶盈科技有限公司</div>
+                </div>
+
+                <div class="hero-divider"></div>
+
+                <div class="hero-description">
+                    <p class="hero-desc-en">Technology-Driven Cross-Border Resource Trading</p>
+                    <p class="hero-desc-zn">科技赋能跨境资源贸易</p>
+                </div>
+
+                <div class="hero-slogan-box">
+                    <span class="slogan-en">Connect Resources, Empower Trade</span>
+                    <span class="slogan-divider">|</span>
+                    <span class="slogan-zn">链接资源，赋能贸易</span>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="cta-btn-primary">
+                        <span>联系我们</span>
+                        <span class="cta-divider">/</span>
+                        <span>Contact Us</span>
+                    </a>
+                    <a href="#about" class="cta-btn-secondary">
+                        <span>了解更多</span>
+                        <span class="cta-divider">/</span>
+                        <span>Learn More</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-zh">关于我们</h2>
+                <h3 class="section-title-en">About Us</h3>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-intro">
+                    <h4 class="block-title-zh">公司简介</h4>
+                    <h5 class="block-title-en">Company Overview</h5>
+                    <p class="block-text-zh">Apex Harbor Limited 是一家在香港注册成立的科技型贸易企业，专注于战略矿产资源的进出口业务。我们致力于通过科技创新赋能供应链管理，为全球工业原材料市场提供高效、可靠的采购与分销解决方案。</p>
+                    <p class="block-text-en">Apex Harbor Limited is a technology-driven trading company incorporated in Hong Kong, specializing in the import and export of strategic mineral resources. We are committed to leveraging technological innovation to empower supply chain management, providing efficient and reliable procurement and distribution solutions for the global industrial raw materials market.</p>
+                </div>
+
+                <div class="about-mission">
+                    <h4 class="block-title-zh">我们的使命</h4>
+                    <h5 class="block-title-en">Our Mission</h5>
+                    <p class="block-text-zh">成为连接全球资源与市场的桥梁，通过专业化的贸易服务和科技驱动的供应链优化，为合作伙伴创造持续价值。</p>
+                    <p class="block-text-en">To become a bridge connecting global resources and markets, creating sustainable value for partners through professional trading services and technology-driven supply chain optimization.</p>
+                </div>
+
+                <div class="about-advantages">
+                    <h4 class="block-title-zh">核心优势</h4>
+                    <h5 class="block-title-en">Core Advantages</h5>
+                    <div class="advantage-grid">
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🌍</div>
+                            <div class="advantage-text-zh">深度参与"一带一路"资源合作</div>
+                            <div class="advantage-text-en">Deep engagement in Belt and Road resource cooperation</div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🤝</div>
+                            <div class="advantage-text-zn">与成熟供应商建立长期稳定关系</div>
+                            <div class="advantage-text-en">Long-term stable partnerships with mature suppliers</div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">⚡</div>
+                            <div class="advantage-text-zn">科技赋能的高效供应链管理</div>
+                            <div class="advantage-text-en">Technology-empowered efficient supply chain management</div>
+                        </div>
+                        <div class="advantage-item">
+                            <div class="advantage-icon">🌐</div>
+                            <div class="advantage-text-zn">专业团队与全球资源网络</div>
+                            <div class="advantage-text-en">Professional team and global resource network</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Section -->
+    <section id="business" class="section business-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-zh">业务领域</h2>
+                <h3 class="section-title-en">Business Overview</h3>
+                <div class="section-divider"></div>
+            </div>
+            <div class="business-grid">
+                <!-- Business Positioning -->
+                <div class="business-card">
+                    <div class="card-icon-wrapper">
+                        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h4 class="card-title-zh">业务定位</h4>
+                    <h5 class="card-title-en">Business Positioning</h5>
+                    <p class="card-text-zn">跨境资源贸易服务商，以科技赋能供应链管理，为工业原材料提供高效、可靠的采购与分销解决方案。</p>
+                    <p class="card-text-en">A cross-border resource trading service provider leveraging technology to empower supply chain management, delivering efficient and reliable procurement and distribution solutions for industrial raw materials.</p>
+                </div>
+
+                <!-- Strategic Layout -->
+                <div class="business-card">
+                    <div class="card-icon-wrapper">
+                        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 21h18"/>
+                            <path d="M5 21V7l8-4 8 4v14"/>
+                        </svg>
+                    </div>
+                    <h4 class="card-title-zn">战略布局</h4>
+                    <h5 class="card-title-en">Strategic Layout</h5>
+                    <ul class="card-list-zn">
+                        <li>响应国家"一带一路"倡议，积极参与沿线国家的资源合作</li>
+                        <li>为国家获取稀缺战略矿产资源提供保障</li>
+                        <li>搭建资源国与下游市场之间的贸易桥梁</li>
+                        <li>通过多元化采购渠道，助力国家资源安全战略</li>
+                    </ul>
+                    <ul class="card-list-en">
+                        <li>Responding to national Belt and Road Initiative, actively participating in resource cooperation along partner countries</li>
+                        <li>Providing assurance for securing scarce strategic mineral resources for the country</li>
+                        <li>Building trade bridges between resource-rich countries and downstream markets</li>
+                        <li>Supporting national resource security strategy through diversified procurement channels</li>
+                    </ul>
+                </div>
+
+                <!-- Trade Scale -->
+                <div class="business-card">
+                    <div class="card-icon-wrapper">
+                        <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <line x1="12" y1="20" x2="12" y2="10"/>
+                            <line x1="18" y1="20" x2="18" y2="4"/>
+                            <line x1="6" y1="20" x2="6" y2="16"/>
+                        </svg>
+                    </div>
+                    <h4 class="card-title-zn">贸易规模</h4>
+                    <h5 class="card-title-en">Trade Scale</h5>
+                    <div class="stat-highlight">
+                        <span class="stat-number">3,000,000+</span>
+                        <span class="stat-unit">Tons</span>
+                    </div>
+                    <p class="card-text-zn">已确认约 300 万吨矿产资源合约，贸易业务呈现持续稳定、逐步增长的良好态势。我们与成熟供应商建立长期稳定合作关系，依托长期供应协议，实现可持续发展。</p>
+                    <p class="card-text-en">Approximately 3 million tons of mineral resources under confirmed contracts. Our trading business demonstrates a consistent and steady growth trend. We have established long-term stable partnerships with mature suppliers, achieving sustainable development through long-term supply agreements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-zn">联系我们</h2>
+                <h3 class="section-title-en">Contact Us</h3>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-card">
+                    <div class="contact-header">
+                        <h4 class="contact-title-zn">商务合作咨询</h4>
+                        <h5 class="contact-title-en">Business Cooperation Inquiry</h5>
+                        <p class="contact-desc-zn">我们诚挚欢迎全球合作伙伴与我们联系，洽谈战略矿产资源的贸易合作事宜。</p>
+                        <p class="contact-desc-en">We sincerely welcome partners from around the world to contact us for cooperation on strategic mineral resources trading.</p>
+                    </div>
+                    <div class="contact-info-list">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label-zn">办公地址 / Office Address</div>
+                                <div class="contact-value-zn">香港屯门青杨路</div>
+                                <div class="contact-value-en">Room 2253, 22/F., Hoi Tai Factory Estate, Tsing Yeung Circuit, Tuen Mun</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label-zn">联系电话 / Phone</div>
+                                <div class="contact-value">+852 62327059</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrapper">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-label-zn">联系邮箱 / Email</div>
+                                <div class="contact-value">apexharbor@163.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4299e1"/>
+                                    <stop offset="100%" style="stop-color:#2b6cb0"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M50 15 L20 75 L35 75 L50 50 L65 75 L80 75 Z" fill="url(#footerLogoGradient)" opacity="0.8"/>
+                            <path d="M15 80 Q30 75, 50 80 Q70 85, 85 80" stroke="#4299e1" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <div class="footer-name">
+                        <span class="footer-name-en">APEX HARBOR LIMITED</span>
+                        <span class="footer-name-zh">顶盈科技有限公司</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#home" class="footer-link">首页 / Home</a>
+                    <a href="#about" class="footer-link">关于 / About</a>
+                    <a href="#business" class="footer-link">业务 / Business</a>
+                    <a href="#contact" class="footer-link">联系 / Contact</a>
+                </div>
+                <div class="footer-copyright">
+                    <p class="copyright-zn">&copy; 2026 Apex Harbor Limited. 版权所有 | 香港注册公司</p>
+                    <p class="copyright-en">&copy; 2026 Apex Harbor Limited. All Rights Reserved | Hong Kong Registered Company</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
